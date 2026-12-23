@@ -29,9 +29,8 @@ Vercel-də layihənin **Settings → Environment Variables** bölməsinə bunlar
 
 | Fayl | Vəzifəsi |
 | --- | --- |
-| `app.mjs` | sorğu emalçısı, təhlükəsizlik yoxlamaları |
-| `server.mjs` | lokal server |
-| `api/index.mjs`, `vercel.json` | Vercel |
+| `server.mjs` | server (kompüterdə və Vercel-də) |
+| `lib/handler.mjs` | sorğu emalçısı, təhlükəsizlik yoxlamaları |
 | `lib/session.mjs` | şifrəli şəxsi sessiya |
 | `lib/dns.mjs` | real DNS yoxlaması |
 | `lib/online.mjs` | online.az sorğuları |

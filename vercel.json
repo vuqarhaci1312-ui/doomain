@@ -1,6 +1,0 @@
-{
-  "functions": {
-    "api/index.mjs": { "includeFiles": "{public,lib}/**", "maxDuration": 30 }
-  },
-  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }]
-}

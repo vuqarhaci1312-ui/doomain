@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<title>doomain.az</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--soft:light-dark(#f5f5f7,#161617);--card:light-dark(#fff,#1d1d1f);--ink:light-dark(#1d1d1f,#f5f5f7);--mut:light-dark(#626267,#a1a1a6);--line:light-dark(#d9d9de,#38383b);--blue:light-dark(#0066cc,#2997ff);--btn:#0071e3;--ok:light-dark(#0a7a33,#30d158);--bad:light-dark(#c9211e,#ff6961)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}h1{font-size:clamp(34px,5.4vw,52px);font-weight:700}h2{font-size:clamp(26px,3.6vw,38px)}h3{font-size:19px;letter-spacing:-.01em}
+p{margin:0}.mut{color:var(--mut)}.sm{font-size:14px}.ok{color:var(--ok)}.bad{color:var(--bad)}
+.in{max-width:1080px;margin:auto;padding-inline:20px}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.sp{justify-content:space-between}.stackv{display:grid;gap:16px}
+button,.btn{font:inherit;font-weight:500;border:0;border-radius:99px;min-height:44px;padding:9px 20px;background:var(--btn);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button:hover,.btn:hover{filter:brightness(1.08)}button.s{background:light-dark(#e8e8ed,#333336);color:var(--ink)}button.t{background:none;color:var(--blue);padding-inline:8px}button.d{background:none;color:var(--bad);padding-inline:8px}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid light-dark(#0071e366,#2997ff88);outline-offset:2px}
+a{color:var(--blue)}input,select,textarea{font:inherit;font-size:16px;width:100%;min-height:46px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:10px 14px}
+input[type=checkbox],input[type=radio]{width:20px;min-height:20px;height:20px;accent-color:var(--btn);flex:none;margin:0}
+label{display:grid;gap:6px;font-size:14px;color:var(--mut)}label.c{display:flex;gap:12px;align-items:center;font-size:16px;color:var(--ink);min-height:44px}
+.card{background:var(--card);border-radius:20px;padding:24px}.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#intro{position:fixed;inset:0;z-index:50;background:#fff;display:grid;place-items:center;transition:opacity .45s ease,visibility .45s}
+#intro.done{opacity:0;visibility:hidden}
+#intro .box{position:relative;width:min(760px,88vw);transition:transform .45s ease}#intro.done .box{transform:scale(1.04)}
+#intro img{display:block;width:100%;height:auto}
+#intro .ghost{filter:grayscale(1);opacity:.14}
+#intro .fill{position:absolute;inset:0;clip-path:inset(0 0 0 0);animation:ifill 1.7s cubic-bezier(.65,0,.35,1) .15s both}
+#intro .edge{position:absolute;top:8%;bottom:8%;left:100%;width:3px;border-radius:3px;background:#0a7a4b;box-shadow:0 0 18px 4px #0a7a4b66;opacity:0;animation:iedge 1.7s cubic-bezier(.65,0,.35,1) .15s both}
+#intro .bar{position:absolute;left:12%;right:12%;bottom:-28px;height:4px;border-radius:4px;background:#0000000f;overflow:hidden}#intro .bar i{display:block;height:100%;background:#0a7a4b;transform-origin:left;animation:ibar 1.7s cubic-bezier(.65,0,.35,1) .15s both}
+@keyframes ifill{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes iedge{0%{left:0;opacity:1}92%{opacity:1}100%{left:100%;opacity:0}}
+@keyframes ibar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+</style>
+<div id="intro" aria-hidden="true"><div class="box"><img class="ghost" src="/img/intro.webp" alt=""><img class="fill" src="/img/intro.webp" alt=""><span class="edge"></span><span class="bar"><i></i></span></div></div>
+<script>(()=>{const el=document.getElementById('intro'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches,t0=Date.now();let shown=false,loaded=document.readyState==='complete';
+const close=()=>{if(!el.isConnected)return;el.classList.add('done');setTimeout(()=>el.remove(),500)};
+const tryClose=()=>{if(shown&&loaded)close()};
+setTimeout(()=>{shown=true;tryClose()},rm?500:1950);addEventListener('load',()=>{loaded=true;tryClose()});setTimeout(close,6000)})();</script>
+<style>
+.top{position:sticky;top:0;z-index:5;background:light-dark(#ffffffe0,#000000d9);backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid light-dark(#0000000f,#ffffff1a)}
+.top .in{display:flex;align-items:center;gap:4px;min-height:54px}.logo{font-weight:700;font-size:19px;letter-spacing:-.03em;color:var(--ink);text-decoration:none;margin-right:auto;padding-block:10px}
+.top a.n{color:var(--ink);text-decoration:none;font-size:14px;padding:12px 10px;white-space:nowrap}.top a.n:hover{color:var(--blue)}.top b{background:var(--btn);color:#fff;border-radius:99px;font-size:13px;padding:1px 7px;margin-left:4px}
+.logo{display:flex;align-items:center;padding-block:4px}.logo img{display:block;height:88px;width:auto}
+@media(max-width:560px){.top a.w{display:none}.logo img{height:62px}.top a.n{padding-inline:7px}}
+</style>
+<header class="top"><nav class="in" aria-label="Əsas"><a class="logo" href="#home" aria-label="doomain.az, ana səhifə"><img src="/img/logo.webp" alt="doomain.az"></a><a class="n w" href="#home">Axtarış</a><a class="n" href="#domains">Domenlərim</a><a class="n" id="acc" href="#account" hidden>Hesab</a></nav></header>
+<main>
+<style>
+.hero{text-align:center;padding-top:clamp(36px,6vw,72px)}.hero p.l{font-size:clamp(18px,2.2vw,21px);color:var(--mut);margin-top:14px}
+.find{display:flex;gap:8px;max-width:640px;margin:28px auto 0;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px;box-shadow:0 8px 30px light-dark(#00000014,#0000)}
+.find input{border:0;background:none;padding-left:20px;outline:0;font-size:18px}.find:focus-within{border-color:var(--btn);box-shadow:0 0 0 4px light-dark(#0071e326,#2997ff40)}.find button{padding-inline:26px}
+
+
+
+
+
+
+
+
+.feat{background:var(--soft);padding-block:clamp(48px,7vw,88px)}.feat .g2{margin-top:32px}.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:28px}.tl button{background:var(--soft);color:var(--ink);border-radius:18px;display:grid;justify-items:start;padding:18px 20px;gap:2px}.tl b{font-size:22px;letter-spacing:-.02em}
+</style>
+<style>pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 ui-monospace,Menlo,monospace;margin:0}.warn{background:light-dark(#fff4e0,#3a2a0c);border-radius:14px;padding:12px 16px;font-size:15px}[hidden]{display:none!important}#hs{justify-content:center;min-height:44px;margin-top:16px;gap:8px}</style>
+<section class="hero in" id="homev"><h1>Adınızı tapın. Domeninizi idarə edin.</h1>
+<form class="find" id="sf"><input id="q" aria-label="Domen adı" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="70"><button>Yoxla</button></form>
+<div id="hs" class="row" aria-live="polite"></div>
+</section>
+<style>
+#app{min-height:calc(100vh - 97px);background:var(--soft);padding-block:clamp(28px,5vw,56px) 72px}#app:empty{display:none}.narrow{max-width:520px}.head{margin-bottom:24px}
+.li{display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line)}.li:last-child{border:0;padding-bottom:0}.li:first-child{padding-top:0}.li .m{flex:1 1 190px}.li b{overflow-wrap:anywhere}
+.big{font-size:clamp(22px,3.4vw,30px);font-weight:600;letter-spacing:-.02em;overflow-wrap:anywhere}.tabs{display:flex;gap:4px;overflow-x:auto;background:light-dark(#e8e8ed,#2a2a2d);padding:4px;border-radius:14px;margin-bottom:20px;max-width:max-content}.tabs button{background:none;color:var(--ink);border-radius:10px;flex:none;padding:6px 16px;min-height:40px;font-size:15px}.tabs button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 4px #0002}
+.tag{font-size:13px;font-weight:500;padding:3px 10px;border-radius:99px;background:light-dark(#e8e8ed,#333336)}.tag.ok{background:light-dark(#dff5e6,#0f3a1d)}.tag.bad{background:light-dark(#fde5e4,#4a1614)}
+.dl{flex-basis:100%;max-width:720px;margin:0 auto;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card);text-align:left}
+.dr{display:flex;align-items:center;gap:12px;padding:12px 18px;border-top:1px solid var(--line)}.dr:first-child{border-top:0}
+.dr .dn{flex:1 1 auto;font-weight:600;overflow-wrap:anywhere}.dr .dn span{color:var(--mut);font-weight:500}
+.dr .pr{min-width:96px;text-align:right;font-variant-numeric:tabular-nums}.dr .go{min-width:64px;text-align:right;font-size:14px}
+.dr.off .dn,.dr.off .pr{color:var(--mut)}
+.nsg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}.nsg label>span{color:var(--ink);font-weight:500}.nsg .opt{color:var(--mut);font-weight:400}
+.nsadd{margin-top:8px;padding-left:0}
+.mono,input.mono,textarea.mono{font-family:ui-monospace,Menlo,monospace;font-size:15px}
+.empty{background:var(--soft);border-radius:14px;padding:28px 20px;text-align:center;color:var(--mut);display:grid;gap:4px;font-size:15px}.empty b{color:var(--ink);font-size:17px;font-weight:600}
+.hl{display:grid;gap:10px}.hi{display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid var(--line);border-radius:14px}.hi .m{flex:1;min-width:0}.hi b{font:600 15px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.hi b.sans{font-family:inherit;font-size:16px}
+.ic{width:38px;height:38px;border-radius:11px;background:var(--soft);color:var(--blue);display:grid;place-items:center;flex:none}
+.dg{font-size:12px;color:var(--mut);overflow-wrap:anywhere;margin-top:6px;line-height:1.45}
+.kv{display:grid;border:1px solid var(--line);border-radius:14px;overflow:hidden}.kr{display:grid;grid-template-columns:minmax(120px,32%) 1fr;gap:12px;padding:11px 16px;border-top:1px solid var(--line);font-size:15px}.kr:first-child{border-top:0}.kr>span{color:var(--mut)}.kr>b{font-weight:500;overflow-wrap:anywhere}.kr.one{grid-template-columns:1fr}
+.fl{display:grid;gap:8px;font-size:14px;color:var(--mut);justify-items:start}
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;background:light-dark(#e8e8ed,#2a2a2d);padding:4px;border-radius:14px}.seg label{display:block;cursor:pointer;position:relative}
+.seg input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;pointer-events:none}.seg span{display:block;padding:7px 16px;border-radius:10px;color:var(--ink);font-size:15px;font-weight:500;min-height:36px}
+.seg input:checked+span{background:var(--card);box-shadow:0 1px 4px #0002}.seg input:focus-visible+span{outline:2px solid var(--btn);outline-offset:1px}
+.tog{align-items:flex-start!important;padding:14px 16px;border:1px solid var(--line);border-radius:14px}.tog input{margin-top:3px!important}.tog span{display:grid;gap:2px}.tog small{color:var(--mut);font-size:14px}
+.est{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.es{border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;gap:4px;align-content:start}.es .t1{font-weight:600;display:flex;align-items:center;gap:8px}.es p{font-size:14px;color:var(--mut);margin:0}.es code{font-size:12px;color:var(--mut);margin-top:4px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--mut);flex:none}.dot.ok{background:var(--ok)}.dot.bad{background:var(--bad)}.dot.warn{background:#e8a317}.dot.lock{background:var(--blue)}
+.tline{list-style:none;margin:0;padding:0;display:grid}.tline li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}.tline li:first-child{border-top:0;padding-top:0}.tline time{color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums}
+details.raw{font-size:14px}details.raw summary{cursor:pointer;color:var(--blue);width:max-content}details.raw pre{margin-top:10px;background:var(--soft);padding:12px 14px;border-radius:12px;font-size:13px}
+button.danger{background:var(--bad)}
+.dlist{display:grid;gap:12px}.dcard{display:flex;align-items:center;gap:16px;background:var(--card);border-radius:20px;padding:18px 20px 18px 18px;transition:box-shadow .15s}.dcard:hover{box-shadow:0 6px 24px light-dark(#0000000f,#0000)}
+.dcard .m{flex:1;min-width:0}.dcard b{font-size:18px;font-weight:600;letter-spacing:-.01em;overflow-wrap:anywhere}.dcard .sm{margin-top:2px}
+.av{width:46px;height:46px;border-radius:14px;background:light-dark(#e8f1fc,#0d2a4a);color:var(--blue);display:grid;place-items:center;font-weight:700;font-size:20px;flex:none;text-transform:uppercase}
+.pill{font-size:13px;font-weight:600;padding:4px 12px;border-radius:99px;background:light-dark(#e8e8ed,#333336);white-space:nowrap}.pill.ok{background:light-dark(#dff5e6,#0f3a1d);color:var(--ok)}.pill.bad{background:light-dark(#fde5e4,#4a1614);color:var(--bad)}
+@media(max-width:560px){.dcard{flex-wrap:wrap}.dcard .m{flex-basis:calc(100% - 62px)}.dcard .pill{margin-left:62px}.dcard button{margin-left:auto}}
+@media(max-width:560px){.kr,.tline li{grid-template-columns:1fr;gap:2px}.hi{flex-wrap:wrap}.hi .m{flex-basis:calc(100% - 52px)}}
+@media(max-width:560px){.nsg{grid-template-columns:1fr}}
+@media(max-width:520px){.dr{flex-wrap:wrap;gap:6px 10px}.dr .dn{flex-basis:100%}.dr .pr{min-width:0;margin-left:auto}}
+.kpi b{display:block;font-size:34px;letter-spacing:-.03em;line-height:1.15}.br{display:grid;grid-template-columns:90px 1fr 84px;gap:12px;align-items:center;font-size:14px;margin-top:12px}.br i{height:12px;border-radius:6px;background:var(--btn);display:block}.br span:last-child{text-align:right}.err{color:var(--bad);font-size:15px}
+</style>
+
+<div id="app"></div>
+</main>
+<style>
+footer{border-top:1px solid var(--line);padding-block:28px 96px;font-size:14px;color:var(--mut)}footer a{color:inherit;padding:10px 0}
+.fab{position:fixed;left:16px;bottom:16px;z-index:6;box-shadow:0 8px 24px #0003}.log{position:fixed;inset:auto 0 0;z-index:7;background:light-dark(#1d1d1f,#1d1d1f);color:#f5f5f7;max-height:62vh;overflow:auto;border-radius:20px 20px 0 0;padding:18px 20px 28px;box-shadow:0 -10px 40px #0005}.log[hidden]{display:none}.log pre{margin:6px 0 0;font:13px/1.5 ui-monospace,Menlo,monospace;color:#c7c7cc;overflow-x:auto}.log details{border-top:1px solid #38383b;padding:10px 0}.log summary{cursor:pointer;min-height:28px;overflow-wrap:anywhere}.log .mut{color:#a1a1a6}
+#toast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);z-index:8;background:#1d1d1f;color:#fff;border:1px solid #48484a;border-radius:14px;padding:11px 20px;max-width:calc(100vw - 32px);opacity:0;pointer-events:none;transition:opacity .2s}#toast.on{opacity:1}
+</style>
+
+<button class="fab s" data-act="log">Sorğu jurnalı</button>
+<section class="log" id="log" aria-label="Sorğu jurnalı" hidden></section><div id="toast" role="status"></div>
+<script>
+{
+const $=s=>document.querySelector(s),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),app=$('#app'),enc=encodeURIComponent;
+let list=null,sel='',tab='ns',data=null,res=null,err='',sec='orderhistory',edit=null,busy=false,seq=0;
+const view=()=>location.hash.slice(1)||'home',dom=()=>list?.find(d=>d.id===sel),lines=s=>(s||'').split('\n').map(x=>x.trim()).filter(Boolean);
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2800)};
+async function api(m,p,b){let r,j;try{r=await fetch('/api/'+p,{method:m,headers:{'x-app':'doomain','content-type':'application/json'},body:b&&JSON.stringify(b)});j=await r.json()}catch{throw new Error('Server cavab vermir. Qara pəncərənin açıq olduğunu yoxlayın.')}
+ if(r.status===401)list=null;if(!r.ok)throw new Error(j.error);return j}
+const F=(id,l,v='',a='')=>`<label for="${id}">${l}<input id="${id}" name="${id}" value="${E(v)}" ${a}></label>`,area=(id,l,v)=>`<label for="${id}">${l}<textarea id="${id}" name="${id}" rows="4" required spellcheck="false">${E(v)}</textarea></label>`,er=()=>err?`<p class="err" role="alert">${E(err)}</p>`:'';
+const conf=()=>`<label for="confirm"><span>Təsdiq üçün <b style="color:var(--ink)">${E(dom().domain)}</b> yazın</span><input id="confirm" name="confirm" autocomplete="off" autocapitalize="none" spellcheck="false" required></label>${er()}`;
+// Ayrı-ayrı xanalar: nameserver və host IP-ləri
+const SL={ns:{max:13,req:2,lab:i=>'DNS server '+i,ph:i=>`ns${i}.example.com`,mode:'url',low:true,add:'Server'},ip:{max:13,req:1,lab:i=>'IP ünvanı '+i,ph:i=>i%2?'192.0.2.'+i:'2001:db8::'+i,mode:'text',add:'IP'}};let cnt={};
+const slot=(p,i,v='')=>{const c=SL[p];return `<label for="${p}_${i}"><span>${c.lab(i)}${i>c.req?' <span class="opt">(istəyə görə)</span>':''}</span><input id="${p}_${i}" name="${p}_${i}" value="${E(c.low?v.toLowerCase():v)}" placeholder="${c.ph(i)}" autocomplete="off" autocapitalize="none" spellcheck="false" inputmode="${c.mode}" ${i<=c.req?'required':''}></label>`};
+const slots=(p,vals,min)=>{const c=SL[p],n=Math.min(c.max,Math.max(min,vals.length,cnt[p]||0));return `<div><div class="nsg" id="g_${p}">${Array.from({length:n},(_,i)=>slot(p,i+1,vals[i])).join('')}</div>${n<c.max?`<button type="button" class="t nsadd" data-act="addslot" data-v="${p}">+ ${c.add} əlavə et</button>`:''}</div>`};
+const multi=(f,p)=>Object.keys(f).filter(k=>new RegExp('^'+p+'_\\d+$').test(k)).sort((a,b)=>a.split('_')[1]-b.split('_')[1]).map(k=>f[k].trim()).filter(Boolean);
+// Görünüş köməkçiləri
+const head=(t,d)=>`<div><h3>${t}</h3>${d?`<p class="sm mut" style="margin-top:6px">${d}</p>`:''}</div>`;
+const empty=(t,d)=>`<div class="empty"><b>${t}</b>${d?`<span>${d}</span>`:''}</div>`;
+const raw=(t,l='online.az səhifəsindəki tam mətn')=>t?`<details class="raw"><summary>${l}</summary><pre>${E(t)}</pre></details>`:'';
+const seg=(name,label,opts,cur)=>`<div class="fl"><span>${label}</span><div class="seg" role="radiogroup" aria-label="${E(label)}">${opts.map(([v,l])=>`<label for="${name}_${v}"><input type="radio" id="${name}_${v}" name="${name}" value="${v}" ${String(v)===String(cur)?'checked':''}><span>${l}</span></label>`).join('')}</div></div>`;
+const kvOf=s=>{const m=s.match(/^([^:]{1,40}):\s*(.+)$/);return m&&!/^https?$/i.test(m[1])?[m[1].trim(),m[2].trim()]:null};
+const pretty=t=>{const L=lines(t);return L.length?`<div class="kv">${L.map(s=>{const k=kvOf(s);return k?`<div class="kr"><span>${E(k[0])}</span><b>${E(k[1])}</b></div>`:`<div class="kr one">${E(s)}</div>`}).join('')}</div>`:''};
+const DATE=/\b(\d{4}-\d\d-\d\d|\d\d[./]\d\d[./]\d{4})(?:[ T]\d\d:\d\d(?::\d\d)?)?/;
+const timeline=t=>{const it=[],pre=[];for(const s of lines(t)){const m=s.match(DATE);if(m)it.push({d:m[0],t:s.replace(m[0],'').replace(/^[\s,;:|–-]+|[\s,;:|–-]+$/g,'')});else if(it.length){const l=it[it.length-1];l.t+=(l.t?' · ':'')+s}else pre.push(s)}
+ return it.length?`<ol class="tline">${it.map(x=>`<li><time>${E(x.d)}</time><div>${E(x.t||'—')}</div></li>`).join('')}</ol>`:''};
+const EPP={ok:['Normal','Domen üzərində heç bir məhdudiyyət yoxdur.','ok'],active:['Aktiv','Domen qeydiyyatdadır və işləyir.','ok'],inactive:['Nameserver yoxdur','Domenə nameserver təyin edilməyib, sayt açılmır.','warn'],
+ clientTransferProhibited:['Transfer bağlıdır','Başqa qeydiyyatçıya köçürmək olmaz. Oğurluğa qarşı normal qorumadır.','lock'],serverTransferProhibited:['Transfer bağlıdır (reyestr)','Reyestr köçürməni bağlayıb.','lock'],
+ clientUpdateProhibited:['Dəyişiklik bağlıdır','Domen məlumatlarını dəyişmək olmaz.','lock'],serverUpdateProhibited:['Dəyişiklik bağlıdır (reyestr)','Reyestr dəyişikliyi bağlayıb.','lock'],
+ clientDeleteProhibited:['Silinmə bağlıdır','Domen təsadüfən silinə bilməz.','lock'],serverDeleteProhibited:['Silinmə bağlıdır (reyestr)','Reyestr silinməni bağlayıb.','lock'],
+ clientRenewProhibited:['Yeniləmə bağlıdır','Müddəti uzatmaq olmaz.','warn'],serverRenewProhibited:['Yeniləmə bağlıdır (reyestr)','Reyestr uzatmanı bağlayıb.','warn'],
+ clientHold:['Dayandırılıb','Domen DNS-də işləmir, sayt və e-poçt açılmır.','bad'],serverHold:['Dayandırılıb (reyestr)','Reyestr domeni DNS-dən çıxarıb.','bad'],
+ pendingTransfer:['Transfer gedir','Domen başqa qeydiyyatçıya köçürülür.','warn'],pendingDelete:['Silinmə gözləyir','Domen tezliklə silinəcək.','bad'],pendingCreate:['Qeydiyyat gedir','Domen yaradılır.','warn'],
+ pendingRenew:['Yeniləmə gedir','Müddət uzadılır.','warn'],pendingUpdate:['Dəyişiklik gedir','Son dəyişiklik tətbiq olunur.','warn'],redemptionPeriod:['Bərpa müddəti','Müddəti bitib. Hələ bərpa etmək olar.','bad'],
+ autoRenewPeriod:['Avtomatik yeniləndi','Bu yaxınlarda avtomatik uzadılıb.','ok'],addPeriod:['Yeni qeydiyyat','Domen bu yaxınlarda qeydiyyata alınıb.','ok'],renewPeriod:['Yeniləndi','Bu yaxınlarda uzadılıb.','ok'],transferPeriod:['Yeni köçürülüb','Domen bu yaxınlarda köçürülüb.','ok']};
+const eppOf=t=>Object.keys(EPP).filter(k=>new RegExp('(^|[^a-z])'+k+'([^a-z]|$)','i').test(t||''));
+const HEX=/\b[0-9a-f]{40,96}\b/i;
+const dsOf=t=>[...(t||'').matchAll(/\b(\d{1,5})\s+(\d{1,3})\s+(\d)\s+([0-9a-f]{40,96})\b/gi)].map(m=>({tag:m[1],alg:m[2],type:m[3],digest:m[4]}));
+const blocked=t=>/^\s*\d{3}\s*$/.test(t||'');
+const eppDate=t=>{const m=(t||'').match(/(\d\d\.\d\d\.\d{4}|\d{4}-\d\d-\d\d)[ T]\d\d:\d\d(?::\d\d)?(?:\s*\(UTC[+-]\d+\))?/);return m?m[0]:''};
+const ALG=[['13','13 · ECDSA P-256'],['14','14 · ECDSA P-384'],['15','15 · Ed25519'],['8','8 · RSA/SHA-256'],['10','10 · RSA/SHA-512']];
+const AZM=['yanvar','fevral','mart','aprel','may','iyun','iyul','avqust','sentyabr','oktyabr','noyabr','dekabr'];
+const azDate=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');return m?`${+m[3]} ${AZM[m[2]-1]} ${m[1]}`:s};
+const left=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');if(!m)return null;const t=new Date();return Math.round((new Date(+m[1],m[2]-1,+m[3])-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/864e5)};
+const ICON={ref:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36L21 8"/><path d="M21 3v5h-5"/></svg>',host:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>',key:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M10.7 12.3 21 2M16 7l3 3M18 5l2 2"/></svg>'};
+const sync=()=>document.querySelectorAll('[data-form=dnssec]').forEach(f=>{const rm=f.querySelector('[name=op]:checked')?.value==='remove';f.querySelectorAll('.addf').forEach(d=>{d.hidden=rm;d.querySelectorAll('input,select,textarea').forEach(i=>i.disabled=rm)})});
+const tabs=(o,c,a)=>`<div class="tabs">${o.map(([k,l])=>`<button data-act="${a}" data-v="${k}" aria-pressed="${k===c}">${l}</button>`).join('')}</div>`,wait='<p class="mut">online.az-dan oxunur…</p>';
+const result=()=>res?`<div class="card stackv" style="margin-top:16px"><h3 class="${res.saved===true?'ok':res.saved===false?'bad':''}">${res.saved===true?'Dəyişiklik saxlanıldı':res.needConfirm?'Aktiv kod var, “Mövcud kodu əvəz et” qutusunu işarələyin':res.saved===false?'Saxlandığı təsdiqlənmədi':'online.az cavabı'}</h3>${res.before?`<p class="sm mut">Əvvəl: ${E(res.before.join(', ')||'yox')}<br>İndi: ${E(res.now.join(', ')||'yox')}</p>`:''}${res.answer?ansView(res.answer):''}</div>`:'';
+const ansView=a=>{let o;try{o=JSON.parse(a)}catch{}if(o&&typeof o==='object'&&!Array.isArray(o)){const r=Object.entries(o).filter(([k])=>!['ok','status','need_confirm'].includes(k));if(r.length)return `<div class="kv">${r.map(([k,v])=>`<div class="kr"><span>${E(k)}</span><b class="mono">${E(typeof v==='object'?JSON.stringify(v):v)}</b></div>`).join('')}</div>`}return `<pre>${E(a)}</pre>`};
+const T={
+ ns:()=>`<form class="card stackv" data-form="nameservers">${head('Nameserver-lər','Ən azı 2 server lazımdır. IP yox, server adını yazın, məsələn ns1.google.com. Dəyişiklik 4–24 saata yayılır, növbəti dəyişiklik 1 saatdan sonra mümkündür.')}<p class="warn">Səhv server saytı və e-poçtu dayandıra bilər. Hazırkı siyahını əvvəlcə bir yerə yazın.</p>${slots('ns',lines(data.text),4)}${conf()}<div><button>online.az-da saxla</button></div></form>`,
+ hosts:()=>edit?`<form class="card stackv" data-form="host">${head(edit.current?E(edit.current):'Yeni host',edit.current?'Bu hostun IP ünvanlarını dəyişin. Ad dəyişmir.':'Öz nameserver-iniz üçün ad və IP ünvanı qeyd edin, məsələn ns1.'+E(dom().domain.toLowerCase())+'.')}${F('name','Host adı',edit.name,edit.current?'readonly class="mono"':'required class="mono" autocapitalize="none" spellcheck="false" placeholder="ns1"')}${slots('ip',edit.ips,2)}${raw([edit.text,...edit.hints].filter(Boolean).join('\n'),'online.az-ın izahı')}${conf()}<div class="row"><button>online.az-da saxla</button><button type="button" class="s" data-act="back">Ləğv et</button></div></form>`
+  :`<div class="card stackv"><div class="row sp" style="align-items:flex-start">${head('Hostlar','Host öz nameserver-inizin (məsələn ns1.'+E(dom().domain.toLowerCase())+') IP ünvanını reyestrdə qeyd edir. Adi sayt üçün lazım deyil.')}<button data-act="hedit" data-v="">+ Yeni host</button></div>${dom().hosts.length?`<div class="hl">${dom().hosts.map(h=>`<div class="hi"><span class="ic">${ICON.host}</span><div class="m"><b>${E(h)}</b><div class="sm mut">Host</div></div><button class="s" data-act="hedit" data-v="${E(h)}">Dəyiş</button><button class="d" data-act="hdel" data-v="${E(h)}">Sil</button></div>`).join('')}</div>`:empty('Host yoxdur','Öz nameserver-inizi qurmursunuzsa, bu bölmə boş qala bilər.')}</div>`,
+ hdel:()=>`<form class="card stackv" data-form="host-delete">${head(E(edit.current)+' silinsin?','Bu, hostu online.az-dan silir və geri qaytarılmır. Host nameserver kimi istifadə olunursa, online.az silməyə icazə verməyəcək.')}${conf()}<div class="row"><button class="danger">Hostu sil</button><button type="button" class="s" data-act="back">Ləğv et</button></div></form>`,
+ dnssec:()=>{const ds=dsOf(data.text);return `<div class="card stackv">${head('DNSSEC','DNS cavablarını saxtalaşdırmağa qarşı imza. DS qeydini DNS provayderiniz verir (Cloudflare, Namecheap və s.). Səhv qeyd domeni tam açılmaz edə bilər.')}${ds.length?`<div class="hl">${ds.map(d=>`<div class="hi"><span class="ic">${ICON.key}</span><div class="m"><b class="sans">Key tag ${E(d.tag)}</b><div class="sm mut">Alqoritm ${E(d.alg)} · Digest növü ${E(d.type)}</div><div class="dg mono">${E(d.digest)}</div></div><button class="d" data-act="dsdel" data-v="${E(d.tag)}">Sil</button></div>`).join('')}</div>`:blocked(data.text)?empty('Göstərilmir','online.az bu bölməyə giriş vermədi (kod '+E(data.text.trim())+').'):empty('DS qeydi yoxdur','DNSSEC bu domendə aktiv deyil.')}${ds.length||HEX.test(data.text||'')?raw(data.text):''}</div>
+<form class="card stackv" data-form="dnssec" style="margin-top:16px">${head('DS qeydi əlavə et və ya sil')}${seg('op','Əməliyyat',[['add','Əlavə et'],['remove','Sil']],'add')}<div class="g2">${F('keyTag','Key tag','','required inputmode="numeric" placeholder="2371"')}<label for="alg" class="addf">Alqoritm<select id="alg" name="alg">${ALG.map(([v,l])=>`<option value="${v}">${l}</option>`).join('')}</select></label></div><div class="addf">${seg('digestType','Digest növü',[['2','SHA-256'],['4','SHA-384'],['1','SHA-1']],'2')}</div><label for="digest" class="addf">Digest<textarea id="digest" name="digest" rows="2" required class="mono" spellcheck="false" autocapitalize="none" placeholder="SHA-256 üçün 64 simvol"></textarea></label>${conf()}<div><button>online.az-a göndər</button></div></form>`},
+ transfer:()=>`<form class="card stackv" data-form="transfer">${head('Transfer kodu','Domeni başqa qeydiyyatçıya köçürmək üçün EPP (auth) kodu. Kod seçdiyiniz müddət bitəndə etibarsız olur.')}<p class="warn">Kodu bilən şəxs domeni başqa qeydiyyatçıya köçürə bilər. Onu heç kimə göndərməyin.</p>${seg('days','Etibarlılıq müddəti',[1,2,3,5,7].map(d=>[d,d+' gün']),3)}<label class="c tog"><input type="checkbox" id="force" name="force"><span><b>Mövcud kodu əvəz et</b><small>Aktiv kod varsa, köhnəsi dərhal etibarsız olur.</small></span></label>${conf()}<div><button>Kod yarat</button></div></form>`,
+ epp:()=>{const s=eppOf(data.text),up=eppDate(data.text);return `<div class="card stackv">${head('EPP status','Mərkəzi reyestrin (nic.az) bu domen üçün qoyduğu statuslar. “Bağlıdır” statusları adətən qoruma üçündür.')}${up?`<div class="kv"><div class="kr"><span>Reyestrdə son yenilənmə</span><b>${E(up)}</b></div></div>`:''}${blocked(data.text)?empty('Göstərilmir','online.az bu bölməyə giriş vermədi (kod '+E(data.text.trim())+').'):s.length?`<div class="est">${s.map(k=>{const[t,d,c]=EPP[k];return `<div class="es"><div class="t1"><i class="dot ${c}"></i>${t}</div><p>${d}</p><code>${k}</code></div>`}).join('')}</div>`:data.text?pretty(data.text):empty('Status tapılmadı')}${s.length?raw(data.text):''}</div>`},
+ history:()=>{const tl=timeline(data.text);return `<div class="card stackv">${head('Domen tarixçəsi','online.az-da bu domenlə edilən əməliyyatlar.')}${blocked(data.text)?empty('Tarixçə göstərilmir','online.az bu bölməyə giriş vermədi (kod '+E(data.text.trim())+'). Tarixçəni online.az saytının özündə yoxlayın.'):tl||(data.text?pretty(data.text):empty('Tarixçə boşdur'))}${tl?raw(data.text):''}</div>`}};
+const V={
+ login:()=>`<div class="narrow" style="margin:auto"><form class="card stackv" data-form="login">${F('username','İstifadəçi adı','','required autocomplete="username" autocapitalize="none"')}${F('password','Şifrə','','type="password" required autocomplete="current-password"')}${er()}<button>Daxil ol</button><p class="sm mut">Hesabınız yoxdur? <a href="https://online.az/?r=site/create" target="_blank" rel="noreferrer">online.az-da qeydiyyatdan keçin</a></p></form></div>`,
+ domains:()=>!list?V.login():`<div class="row sp head" style="align-items:flex-end"><div><h2>Domenlərim</h2><p class="mut" style="margin-top:8px">online.az hesabınızda ${list.length} domen</p></div><div class="row"><button class="s" data-act="reload">${ICON.ref} Yenilə</button><button class="t" data-act="out">Çıxış</button></div></div>${er()}${list.length?`<div class="dlist">${list.map(d=>{const x=left(d.expires),act=/aktiv|active/i.test(d.status),warn=x!=null&&x<=30;return `<div class="dcard"><span class="av">${E(d.domain[0]||'?')}</span><div class="m"><b>${E(d.domain.toLowerCase())}</b><div class="sm mut">${d.expires?`Bitmə tarixi ${E(azDate(d.expires))}`:'Bitmə tarixi bilinmir'}${x!=null?` · <span class="${warn?'bad':''}">${x<0?'müddəti bitib':x+' gün qalıb'}</span>`:''}${d.hosts?.length?` · ${d.hosts.length} host`:''}</div></div><span class="pill ${warn?'bad':act?'ok':''}">${warn&&x>=0?'Tezliklə bitir':E(d.status.charAt(0).toUpperCase()+d.status.slice(1))}</span><button data-act="open" data-v="${E(d.id)}">İdarə et</button></div>`}).join('')}</div>`:`<div class="card">${empty('Bu hesabda domen yoxdur','online.az-da domen alandan sonra “Yenilə” basın.')}</div>`}`,
+ domain:()=>!list?V.login():!dom()?V.domains():`<a class="btn" href="#domains" style="background:none;color:var(--blue);padding-left:0">Geri</a><div class="head"><h2 style="overflow-wrap:anywhere">${E(dom().domain)}</h2><p class="mut" style="margin-top:6px">${E(dom().status)}, bitmə tarixi ${E(dom().expires)}</p></div>${tabs([['ns','Nameserver'],['hosts','Hostlar'],['dnssec','DNSSEC'],['transfer','Transfer'],['epp','EPP status'],['history','Tarixçə']],tab,'tab')}${data?T[edit?.del?'hdel':tab]():err?er():wait}${result()}`,
+ account:()=>!list?V.login():`<div class="head"><h2>Hesab</h2></div>${tabs([['orderhistory','Ödəmələr'],['contracthistory','Müqavilələr'],['emails','Məktublar']],sec,'sec')}<div class="card">${data?`<pre>${E(data.text||'Məlumat yoxdur.')}</pre>`:err?er():wait}</div>`};
+function render(){const v=view(),h=!V[v];$('#homev').hidden=!h;app.innerHTML=h?'':`<div class="in">${V[v]()}</div>`;$('#acc').hidden=!list;sync()}
+addEventListener('change',e=>{if(e.target.name==='op')sync()});
+async function load(){const my=++seq,v=view();data=null;err='';if(!list||!['domain','account'].includes(v)||(v==='domain'&&!dom()))return render();
+ if(v==='domain'&&['hosts','transfer'].includes(tab)){data={};return render()}render();
+ try{const d=v==='account'?await api('GET','section?page='+sec):tab==='epp'?await api('GET','epp?domain='+enc(dom().domain)):await api('GET',{ns:'nameservers',dnssec:'dnssec',history:'history'}[tab]+'?id='+sel);if(my!==seq)return;data=d}catch(e){if(my!==seq)return;err=e.message}render()}
+const reload=async()=>{list=(await api('GET','domains')).domains};
+async function journal(){const{log}=await api('GET','log');$('#log').innerHTML=`<div class="row sp"><h3>online.az sorğuları</h3><button class="s" data-act="log" style="background:#333336;color:#fff">Bağla</button></div><p class="sm mut">Real sorğular. Yalnız sahə adları göstərilir, dəyərlər yox.</p><pre style="margin-top:12px">${log.map(x=>E(`${x.status} ${x.method} ?r=${x.route} [${x.fields.join(', ')}] ${x.type}, yönləndirmə ${x.redirects}, ${x.bytes} simvol, ${x.ms} ms`)).join('\n\n')||'Hələ sorğu yoxdur.'}</pre>`}
+const go=h=>{if(location.hash==='#'+h)load();else location.hash=h};
+const A={
+ async log(){const e=$('#log');e.hidden=!e.hidden;if(!e.hidden)await journal()},
+ tab(v){tab=v;res=edit=null;cnt={};return load()},sec(v){sec=v;return load()},open(v){sel=v;tab='ns';res=edit=null;cnt={};go('domain')},
+ addslot(p){const g=$('#g_'+p),i=g.children.length+1,c=SL[p];if(!c||i>c.max)return;cnt[p]=i;g.insertAdjacentHTML('beforeend',slot(p,i));$('#'+p+'_'+i).focus();if(i>=c.max)g.nextElementSibling?.remove()},
+ dsdel(v){const f=$('[data-form=dnssec]');f.querySelector('#op_remove').checked=true;sync();f.querySelector('#keyTag').value=v;f.scrollIntoView({behavior:'smooth',block:'center'});f.querySelector('#confirm').focus({preventScroll:true})},
+ async reload(){await reload();render();toast('Siyahı yeniləndi')},async out(){await api('POST','logout');list=null;render()},
+ async hedit(v){res=null;cnt={};edit={current:v,...await api('GET','hostform?id='+sel+'&name='+enc(v))};render()},hdel(v){res=null;edit={current:v,del:true};render()},back(){edit=null;render()}};
+const send=async(p,b)=>{res=null;const r=await api('POST',p,{...b,id:sel});await reload();res=r;edit=null;await load();$('#app .card:last-child')?.scrollIntoView({block:'nearest'})};
+const SUB={
+ async login(f){await api('POST','login',f);await reload();go(view()==='home'?'domains':view())},
+ nameservers:f=>send('nameservers',{confirm:f.confirm,ns:multi(f,'ns')}),host:f=>send('host',{confirm:f.confirm,name:f.name,ips:multi(f,'ip'),current:edit.current}),'host-delete':f=>send('host-delete',{confirm:f.confirm,current:edit.current}),
+ dnssec:f=>f.op==='remove'?send('dnssec-remove',{confirm:f.confirm,keyTag:f.keyTag}):send('dnssec',f),transfer:f=>send('transfer',{confirm:f.confirm,days:+f.days,force:!!f.force})};
+async function run(fn,form){if(busy)return;busy=true;err='';const btn=form?.querySelector('button:not([type=button])'),lbl=btn?.textContent;if(btn){btn.disabled=true;btn.textContent='Göndərilir…'}
+ try{await fn()}catch(e){err=e.message;const v=form?[...form.elements].filter(e=>e.id&&e.type!=='password').map(e=>[e.id,e.type==='checkbox'||e.type==='radio'?e.checked:e.value]):[];render();v.forEach(([i,x])=>{const e=document.getElementById(i);if(e)typeof x==='boolean'?e.checked=x:e.value=x});sync();if(!$('#app .err'))toast(err)}
+ finally{busy=false;if(btn?.isConnected){btn.disabled=false;btn.textContent=lbl}if(!$('#log').hidden)journal().catch(()=>{})}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(b)run(()=>A[b.dataset.act](b.dataset.v))});
+document.addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(f.dataset.form){const v=Object.fromEntries(new FormData(f));run(()=>SUB[f.dataset.form](v),f)}});
+addEventListener('hashchange',()=>{res=edit=null;load();scrollTo(0,0)});
+
+// Yazdıqca axtarış
+const clean=q=>q.trim().toLowerCase().replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/\/.*$/,'').split('.')[0].replace(/ə/g,'e').replace(/ı|i̇/g,'i').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ğ/g,'g').replace(/ş/g,'s').replace(/ç/g,'c').replace(/\s+/g,'-');
+// İllik qiymətlər (AZN). online.az qiymət siyahısını açıq dərc etmir: rəqəmləri buraya yazın, null olanlar "—" göstərilir.
+const PRICES={'.az':null,'.com.az':null,'.net.az':null,'.org.az':null,'.info.az':null,'.biz.az':null,'.co.az':null,'.pro.az':null,'.name.az':null,'.pp.az':null,'.int.az':null};
+const price=t=>PRICES[t]==null?'—':Number(PRICES[t]).toFixed(2)+' AZN';
+let turn=0,timer;
+const check=async()=>{const my=++turn,n=clean($('#q').value),h=$('#hs');clearTimeout(timer);if(!n){h.textContent='';return}h.innerHTML='<span class="mut">Yoxlanılır…</span>';
+ try{const{results}=await api('GET','search?q='+enc(n));if(my!==turn)return;h.innerHTML=`<div class="dl">${results.map(x=>{const t=x.domain.slice(n.length),f=x.status==='free',k=x.status==='taken';return `<div class="dr${k?' off':''}" title="${E(x.ns.join(', '))}"><div class="dn">${E(n)}<span>${E(t)}</span></div><span class="tag ${f?'ok':k?'bad':''}">${f?'Boş':k?'Tutulub':'Bilinmir'}</span><div class="pr">${f?price(t):''}</div><div class="go">${f?'<a href="https://online.az/" target="_blank" rel="noreferrer">Al</a>':''}</div></div>`}).join('')}</div>`+`<p class="sm mut" style="flex-basis:100%">“Tutulub” dəqiqdir. “Boş” ehtimaldır: DNS-ə qoşulmayan və ya ehtiyatda saxlanan ad da belə görünür.${results.some(x=>x.status==='free')?' <a href="https://online.az/" target="_blank" rel="noreferrer">online.az-da alın</a>':''}</p>`}catch(e){if(my===turn)h.innerHTML=`<p class="err">${E(e.message)}</p>`}};
+$('#q').addEventListener('input',e=>{const n=clean(e.target.value);clearTimeout(timer);turn++;if(n.length<3)$('#hs').textContent='';else timer=setTimeout(check,450)});
+$('#sf').addEventListener('submit',check);
+render();reload().catch(()=>{}).then(()=>load());
+}
+</script>
+</body>
+</html>
